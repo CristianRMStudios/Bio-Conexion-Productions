@@ -1,0 +1,313 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Conexión Studios — estudio creativo independiente. Música, entretenimiento y proyectos originales.">
+  <title>Conexión Studios — Official Website</title>
+  <link rel="icon" type="image/svg+xml" href="https://i.pinimg.com/736x/6d/72/5a/6d725a169c2182ec440eaa858afd53aa.jpg">
+  <link rel="shortcut icon" href="https://i.pinimg.com/736x/6d/72/5a/6d725a169c2182ec440eaa858afd53aa.jpg">
+  <link rel="apple-touch-icon" href="assets/Imagenes/logo.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/functions.js" defer></script>
+</head>
+<body>
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+  <div class="pointer-glow" aria-hidden="true"></div>
+
+  <header class="site-header glass">
+    <a class="brand" href="#inicio" aria-label="Conexión Studios, inicio">
+      <span class="brand-name">CONEXIÓN <small>Productions</small></span>
+    </a>
+    <button class="menu-toggle glass-button" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav-link active">Inicio</a>
+      <a href="#estudio" class="nav-link">Estudio</a>
+      <a href="#musica" class="nav-link">Música</a>
+      <a href="#videos" class="nav-link">Proyectos</a>
+      <a href="#redes" class="nav-link">Redes</a>
+    </nav>
+    <a class="header-cta glass-button" href="#colaboradores">Colaborar <span>↗</span></a>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero section-shell">
+      <div class="hero-banner tilt-card" id="heroBanner">
+        <video class="hero-video" id="heroVideo" autoplay muted loop playsinline preload="metadata"
+          poster="assets/Imagenes/logo.jpeg">
+          <source src="assets/Video/Banner-Principal.mp4" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+        <div class="hero-topline"><span>INDEPENDENT CREATIVE STUDIO</span><span>EST. CONEXIÓN</span></div>
+
+        <div class="hero-profile reveal">
+          <div class="profile-frame glass">
+            <video class="profile-video" autoplay muted loop playsinline preload="metadata"
+              poster="">
+              <source src="" type="video/mp4">
+            </video>
+            <img id="profilePhoto" crossorigin="anonymous"
+              src="assets/Imagenes/logo.jpeg"
+              alt="Foto de perfil de Conexión Studios">
+            <span class="profile-ring" aria-hidden="true"></span>
+          </div>
+          <p class="eyebrow"><span class="status-dot"></span> CREATIVIDAD QUE CONECTA</p>
+          <h1>CONEXIÓN<br><em>PRODUCTIONS</em></h1>
+          <p class="hero-copy">Creamos historias, música y experiencias que conectan con el mundo.</p>
+          <div class="hero-actions">
+            <a class="glass-button primary-button" href="#estudio">Descubrir el estudio <span>↘</span></a>
+            <a class="glass-button" href="#musica">Explorar música</a>
+          </div>
+        </div>
+
+        <div class="hero-bottomline"><span>STORYTELLING · MUSIC · ENTERTAINMENT</span><span>SCROLL TO EXPLORE ↓</span></div>
+      </div>
+    </section>
+
+    <section id="estudio" class="section section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">01 / QUIÉNES SOMOS</p>
+        <h2>Ideas con identidad.<br><em>Historias con conexión.</em></h2>
+      </div>
+      <div class="about-grid">
+        <article class="glass-card about-card reveal tilt-card">
+          <span class="card-index">NUESTRA VISION</span>
+          <h3>Un universo creativo independiente.</h3>
+          <p>Conexión Productions es un espacio creativo enfocado en desarrollar contenido original, proyectos audiovisuales, música y entretenimiento con una identidad propia.</p>
+          <a class="text-link" href="#colaboradores">Conoce el equipo <span>↗</span></a>
+        </article>
+        <div class="about-art reveal tilt-card" role="img" aria-label="Composición visual de referencia en blanco y negro">
+          <img src="assets/Imagenes/about-art.jpg" alt="Estudio creativo de referencia">
+          <div class="art-word"><br><br>PROXIMAMENTE</div>
+          <span class="art-caption">NOMBRE DEL PROXIMO ARTISTA</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="musica" class="section section-shell">
+      <div class="music-orbs" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="section-heading reveal">
+        <p class="eyebrow">02 / AUDIO ARCHIVE</p>
+        <h2>La música también<br><em>cuenta historias.</em></h2>
+      </div>
+      <div class="music-layout">
+        <article class="album-feature glass-card reveal tilt-card">
+          <!-- AUDIO ARCHIVE / PORTADA: cambia aquí la imagen de referencia inicial del cover. -->
+          <div class="album-cover" id="albumCover">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=1200&q=85" alt="Imagen de referencia para portada musical">
+            <span class="cover-label">CONEXIÓN<br>STUDIOS</span>
+            <span class="cover-number">001</span>
+          </div>
+          <!-- AUDIO ARCHIVE / DATOS: título y artista se actualizan desde releases en functions.js. -->
+          <div class="album-meta">
+            <div><p class="eyebrow">FEATURED RELEASE</p><h3 id="trackTitle">Demo track</h3><p id="trackArtist">Conexión Studios · Demo</p></div>
+          </div>
+          <!-- AUDIO ARCHIVE / AUDIO: audioPlayer carga src desde releases; la barra usa timeupdate. -->
+          <div class="player">
+            <div class="player-top"><span class="now-playing"><i></i><i></i><i></i><b id="playerStatus">REPRODUCTOR DE MUESTRA</b></span><span id="timeDisplay">0:00 / 0:00</span></div>
+            <div class="progress-track" role="slider" aria-label="Progreso de reproducción" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="progress-fill"></div></div>
+            <div class="player-controls">
+              <button class="player-btn" id="prevTrack" type="button" aria-label="Canción anterior">|◀</button>
+              <button class="player-btn play-btn" id="playPause" type="button" aria-label="Reproducir">▶</button>
+              <button class="player-btn" id="nextTrack" type="button" aria-label="Siguiente canción">▶|</button>
+              <label class="volume-control">VOL <input id="volume" type="range" min="0" max="1" step="0.05" value="0.75"></label>
+            </div>
+          </div>
+          <audio id="audioPlayer" preload="none"></audio>
+        </article>
+
+        <aside class="tracklist glass-card reveal tilt-card">
+          <div class="tracklist-heading"><div><p class="eyebrow">DISCOGRAPHY</p><h3>EP / Álbum</h3></div><span class="track-count" id="trackCount">03 TRACKS</span></div>
+          <div class="release-tabs"><button class="release-tab active" data-release="ep" type="button">EP / DEMO</button><button class="release-tab" data-release="album" type="button">ÁLBUM</button><button class="release-tab" data-release="single" type="button">SINGLE</button></div>
+          <!-- AUDIO ARCHIVE / DISCOGRAPHY: esta lista se crea desde releases en functions.js. -->
+          <div class="track-list" id="trackList"></div>
+          <p class="tracklist-note">Las pistas de demostración solo son avances no son lanzamientos oficiales.</p>
+        </aside>
+      </div>
+      <div class="platform-row reveal">
+        <span>ESCUCHA TAMBIÉN EN</span>
+        <a class="platform spotify" href="https://open.spotify.com/intl-es/artist/1r2FstBlsJ2t6IcfuppnNw?si=wYufqkAORYiSYGxEPKvINg" target="_blank" rel="noopener"><b>●</b> Spotify</a>
+        <a class="platform youtube" href="https://www.youtube.com/channel/UCTThAQd6TySadjb6IIBEiwQ" target="_blank" rel="noopener"><b>▶</b> YouTube</a>
+      </div>
+    </section>
+
+    <section id="videos" class="section section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">03 / VISUAL STORIES</p>
+        <h2>Proyectos que<br><em>cobran vida.</em></h2>
+      </div>
+      <div class="video-grid">
+        <a class="video-card glass-card reveal tilt-card" href="" target="_blank" rel="noopener">
+          <div class="video-thumb"><img src="assets/Imagenes/banner.jpeg" alt="Referencia de producción audiovisual"><span class="video-play">▶</span><span class="video-tag">VIDEOS MUSICALES</span></div>
+          <div class="video-info"><div><h3>Videos Musicales Oficiales</h3><p>Canciones Originales, Cover Versions, Impulsar a Nuevos Artistas</p></div><span>↗</span></div>
+        </a>
+        <a class="video-card glass-card reveal tilt-card" href="" target="_blank" rel="noopener">
+          <div class="video-thumb"><img src="assets/Imagenes/banner.jpeg" alt="Referencia de cámara y producción"><span class="video-play">▶</span><span class="video-tag">ENTRETENIMIENTO</span></div>
+          <div class="video-info"><div><h3>Contenido y Entretenimiento</h3><p>Ideas, colaboraciones y novedades.</p></div><span>↗</span></div>
+        </a>
+      </div>
+    </section>
+
+    <section id="redes" class="section section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">04 / STAY CONNECTED</p>
+        <h2>Conecta con<br><em>nuestro universo.</em></h2>
+      </div>
+      <div class="social-grid reveal">
+        <a class="social-card social-youtube" href="https://www.youtube.com/@ConexionProductions" target="_blank" rel="noopener" aria-label="YouTube">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#ff0000" d="M9.6 15.6V8.4L15.8 12l-6.2 3.6Z"/></svg>
+          <span><b>YouTube</b><small>Vídeos y estrenos</small></span><i>↗</i>
+        </a>
+        <a class="social-card social-twitch" href="https://www.twitch.tv/conexionproductions" target="_blank" rel="noopener" aria-label="Twitch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.2 2 2 6v14h5v2h3l2-2h4l6-6V2H4.2Zm16 11-3.5 3.5H11l-2.5 2.5v-2.5H4V4h16.2v9ZM10 6h2v6h-2V6Zm5 0h2v6h-2V6Z"/></svg>
+          <span><b>Twitch</b><small>Directos y comunidad</small></span><i>↗</i>
+        </a>
+        <a class="social-card social-tiktok" href="https://www.tiktok.com/@conexionproductions" target="_blank" rel="noopener" aria-label="TikTok">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#25f4ee" transform="translate(-.45 -.15)" d="M16.7 2c.3 2.2 1.5 3.7 3.8 4.1v3.1c-1.4-.1-2.7-.5-3.8-1.2v6.4a6.1 6.1 0 1 1-5.2-6v3.2a3 3 0 1 0 2 2.8V2h3.2Z"/><path fill="#fe2c55" transform="translate(.45 .15)" d="M16.7 2c.3 2.2 1.5 3.7 3.8 4.1v3.1c-1.4-.1-2.7-.5-3.8-1.2v6.4a6.1 6.1 0 1 1-5.2-6v3.2a3 3 0 1 0 2 2.8V2h3.2Z"/><path fill="#fff" d="M16.7 2c.3 2.2 1.5 3.7 3.8 4.1v3.1c-1.4-.1-2.7-.5-3.8-1.2v6.4a6.1 6.1 0 1 1-5.2-6v3.2a3 3 0 1 0 2 2.8V2h3.2Z"/></svg>
+          <span><b>TikTok</b><small>Clips y novedades</small></span><i>↗</i>
+        </a>
+        <a class="social-card social-discord" href="https://discord.com/invite/pchUytsw5g" target="_blank" rel="noopener" aria-label="Discord">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.6 5.3A18 18 0 0 0 15.1 4l-.6 1.2a16 16 0 0 0-5 0L8.9 4a18 18 0 0 0-4.5 1.3A18.7 18.7 0 0 0 1.5 18a18 18 0 0 0 5.5 2.8l1.4-2a7 7 0 0 1-2.1-.9l.5-.4a12.8 12.8 0 0 0 10.4 0l.5.4a7 7 0 0 1-2.1.9l1.4 2A18 18 0 0 0 22.5 18a18.7 18.7 0 0 0-2.9-12.7ZM8.3 15.4c-1.1 0-2-1-2-2.3s.9-2.3 2-2.3 2 1 2 2.3-.9 2.3-2 2.3Zm7.4 0c-1.1 0-2-1-2-2.3s.9-2.3 2-2.3 2 1 2 2.3-.9 2.3-2 2.3Z"/></svg>
+          <span><b>Discord</b><small>Servidor de comunidad</small></span><i>↗</i>
+        </a>
+        <a class="social-card social-kick" href="https://kick.com/conexionproductions" target="_blank" rel="noopener" aria-label="Kick">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 2h5v7h3V2h5v7h2V4h5v6h-3v3h3v6h-5v-5h-2v5h-5v-7H7v7H2V2Z"/></svg>
+          <span><b>Kick</b><small>Directos y contenido</small></span><i>↗</i>
+        </a>
+      </div>
+    </section>
+
+    <section id="colaboradores" class="section section-shell">
+      <div class="section-heading reveal">
+        <p class="eyebrow">05 / CREATIVE NETWORK</p>
+        <h2>Colaboradores<br><em>oficiales.</em></h2>
+        <p class="section-intro">Personas y equipos que forman parte de nuestros proyectos.</p>
+      </div>
+      <div class="collaborator-grid">
+        <article class="collaborator credential glass-card reveal tilt-card" data-accent="#78d6ad">
+          <div class="credential-photo">
+            <img crossorigin="anonymous" src="assets/Imagenes/logo.jpeg" alt="Foto de referencia de colaborador">
+            <span class="credential-watermark">DIRECTOR<br>GENERAL</span>
+          </div>
+          <div class="credential-info"><span class="credential-id">C+ / 001</span><div class="credential-name-bubble"><h3>Conexión Productions</h3><p></p></div><span class="collab-status">Fundador</span></div>
+        </article>
+        <article class="collaborator credential glass-card reveal tilt-card" data-accent="#78acd9">
+          <div class="credential-photo">
+            <img crossorigin="anonymous" src="assets/Colab/CRM.jpeg" alt="Foto de referencia de colaboradora">
+            <span class="credential-watermark">DIRECTOR CREATIVO<br></span>
+          </div>
+          <div class="credential-info"><span class="credential-id">C+ / 082</span><div class="credential-name-bubble"><h3>CRONEX</h3><p>Porque le llaman la Sin Sentimientos</p></div><span class="collab-status">Editor General</span></div>
+        </article>
+        <article class="collaborator credential glass-card reveal tilt-card" data-accent="#dc927d">
+          <div class="credential-photo">
+            <img crossorigin="anonymous" src="assets/Imagenes/No Hay Nada.jpg" alt="Foto de referencia de colaborador">
+            <span class="credential-watermark"><br></span>
+          </div>
+          <div class="credential-info"><span class="credential-id">C+ / 000</span><div class="credential-name-bubble"><h3>Próximo colaborador</h3><p>Producción audiovisual</p></div><span class="collab-status">COMING SOON</span></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <section class="join-cta section-shell reveal" aria-labelledby="joinTitle">
+    <div><p class="eyebrow">AYUDA / ÚNETE</p><h2 id="joinTitle">Haz que el estudio<br><em>crezca contigo.</em></h2></div>
+    <button class="join-button glass-button" id="openJoin" type="button">Ayudar o unirme <span>↗</span></button>
+  </section>
+  <footer class="site-footer section-shell">
+    <div class="footer-brand"><div><b>CONEXIÓN STUDIOS</b><small>INDEPENDENT CREATIVE STUDIO</small></div></div>
+    <p>© <span id="year"></span> Conexión Studios. Todos los derechos reservados.</p>
+    <a href="#inicio" class="back-top">VOLVER ARRIBA ↑</a>
+  </footer>
+  <dialog class="join-dialog" id="joinDialog" aria-labelledby="joinDialogTitle">
+    <form class="join-form" id="joinForm">
+      <button class="dialog-close" id="closeJoin" type="button" aria-label="Cerrar">×</button>
+      <p class="eyebrow">CONEXIÓN PRODUCTIONS</p>
+      <h2 id="joinDialogTitle">Ayuda o únete al estudio</h2>
+      <div class="form-progress" aria-label="Progreso del formulario"><span class="active"></span><span></span><span></span><span></span></div>
+      <div class="form-step active" data-step="1">
+        <div class="form-section"><span>01</span><b>Información de contacto</b></div>
+        <div class="form-grid">
+          <label>Nombre completo *<input name="name" type="text" required autocomplete="name"></label>
+          <label>Correo electrónico *<input id="emailInput" name="email" type="email" required autocomplete="email" list="emailSuggestions" placeholder="nombre@gmail.com"></label>
+          <datalist id="emailSuggestions"></datalist>
+          <label>Nombre artístico<input name="artist" type="text"></label>
+          <div class="compact-dropdown age-dropdown" data-type="single" data-name="age">
+            <button type="button" class="dropdown-trigger">Edad: Seleccionar <span>⌄</span></button>
+            <div class="dropdown-panel age-panel">
+              <button type="button" data-value="17">17 años</button><button type="button" data-value="18">18 años</button><button type="button" data-value="19">19 años</button><button type="button" data-value="20">20 años</button><button type="button" data-value="21">21 años</button><button type="button" data-value="22">22 años</button><button type="button" data-value="23">23 años</button><button type="button" data-value="24">24 años</button><button type="button" data-value="25">25 años</button><button type="button" data-value="26">26 años</button><button type="button" data-value="27">27 años</button><button type="button" data-value="28">28 años</button><button type="button" data-value="29">29 años</button><button type="button" data-value="30">30 años</button>
+            </div>
+            <input id="ageInput" type="hidden" name="age" value="">
+          </div>
+          <div class="compact-dropdown country-dropdown" data-type="single" data-name="country">
+            <button type="button" class="dropdown-trigger">País: Seleccionar <span>⌄</span></button>
+            <div class="dropdown-panel country-panel">
+              <button type="button" data-value="México">México</button><button type="button" data-value="Estados Unidos">Estados Unidos</button><button type="button" data-value="Colombia">Colombia</button><button type="button" data-value="Argentina">Argentina</button><button type="button" data-value="España">España</button><button type="button" data-value="Venezuela">Venezuela</button><button type="button" data-value="Guatemala">Guatemala</button><button type="button" data-value="Honduras">Honduras</button><button type="button" data-value="El Salvador">El Salvador</button><button type="button" data-value="Nicaragua">Nicaragua</button><button type="button" data-value="Costa Rica">Costa Rica</button><button type="button" data-value="Panamá">Panamá</button><button type="button" data-value="Ecuador">Ecuador</button><button type="button" data-value="Perú">Perú</button><button type="button" data-value="Chile">Chile</button><button type="button" data-value="Uruguay">Uruguay</button><button type="button" data-value="Paraguay">Paraguay</button><button type="button" data-value="Bolivia">Bolivia</button><button type="button" data-value="Cuba">Cuba</button><button type="button" data-value="República Dominicana">República Dominicana</button><button type="button" data-value="Puerto Rico">Puerto Rico</button><button type="button" data-value="Canadá">Canadá</button><button type="button" data-value="Brasil">Brasil</button><button type="button" data-value="Otro">Otro</button>
+            </div>
+            <input type="hidden" name="country" value="">
+          </div>
+          <label id="guardianWrap" class="confirmation guardian-confirmation" hidden><input id="guardianAuthorization" name="guardian" type="checkbox"><span>Autorización del tutor: confirmo que soy madre, padre o tutor autorizado y permito esta solicitud. Esta autorización se requiere desde 17 años en adelante, incluso 18+.</span></label>
+        </div>
+      </div>
+      <div class="form-step" data-step="2">
+        <div class="form-section"><span>02</span><b>Área de colaboración</b></div>
+        <div class="compact-dropdown area-dropdown" data-type="single" data-name="areas">
+          <button type="button" class="dropdown-trigger">Área: Seleccionar <span>⌄</span></button>
+          <div class="dropdown-panel">
+            <button type="button" data-value="Edición de vídeo">Edición de vídeo</button>
+            <button type="button" data-value="Producción musical">Producción musical</button>
+            <button type="button" data-value="Diseño gráfico">Diseño gráfico</button>
+            <button type="button" data-value="Animación 2D / 3D">Animación 2D / 3D</button>
+            <button type="button" data-value="Doblaje y actuación de voz">Doblaje y actuación de voz</button>
+            <button type="button" data-value="Guion y escritura">Guion y escritura</button>
+            <button type="button" data-value="Actuación">Actuación</button>
+            <button type="button" data-value="Videojuegos">Videojuegos</button>
+            <button type="button" data-value="Dirección y producción">Dirección y producción</button>
+            <button type="button" data-value="Redes sociales y publicidad">Redes sociales y publicidad</button>
+            <button type="button" data-value="Fotografía">Fotografía</button>
+            <button type="button" data-value="Otra área">Otra área</button>
+          </div>
+          <input type="hidden" name="areas" value="">
+        </div>
+        <div class="form-grid">
+          <div class="compact-dropdown" data-type="single" data-name="experience">
+            <button type="button" class="dropdown-trigger">Experiencia: Sin experiencia <span>⌄</span></button>
+            <div class="dropdown-panel"><button type="button" data-value="Sin experiencia">Sin experiencia</button><button type="button" data-value="Principiante">Principiante</button><button type="button" data-value="Intermedio">Intermedio</button><button type="button" data-value="Avanzado">Avanzado</button><button type="button" data-value="Profesional">Profesional</button></div>
+            <input type="hidden" name="experience" value="Sin experiencia">
+          </div>
+          <div class="compact-dropdown" data-type="single" data-name="availability">
+            <button type="button" class="dropdown-trigger">Disponibilidad: Por definir <span>⌄</span></button>
+            <div class="dropdown-panel"><button type="button" data-value="Por definir">Por definir</button><button type="button" data-value="Tiempo completo">Tiempo completo</button><button type="button" data-value="Tiempo parcial">Tiempo parcial</button><button type="button" data-value="Por proyecto">Por proyecto</button><button type="button" data-value="Fines de semana">Fines de semana</button></div>
+            <input type="hidden" name="availability" value="Por definir">
+          </div>
+          <label class="full-field">Portafolio, redes sociales o trabajos anteriores<input name="portfolio" type="url" placeholder="https://"></label>
+        </div>
+      </div>
+      <div class="form-step" data-step="3">
+        <div class="form-section"><span>03</span><b>Tu propuesta</b></div>
+        <label>¿Por qué quieres colaborar con Conexión Productions? *<textarea name="motivation" rows="4" required></textarea></label>
+        <label>¿Qué te gustaría hacer, colaborar o aportar? *<textarea name="proposal" rows="5" required></textarea></label>
+        <label>¿Hay algo más que quieras compartir?<textarea name="extra" rows="3"></textarea></label>
+      </div>
+      <div class="form-step" data-step="4">
+        <div class="form-section"><span>04</span><b>Confirmación</b></div>
+        <label class="confirmation"><input name="confirmation" type="checkbox" required><span>Confirmo que la información proporcionada es correcta y acepto que Conexión Studios utilice mis datos para ponerse en contacto conmigo respecto a esta solicitud.</span></label>
+      </div>
+      <div class="form-nav">
+        <button class="glass-button" id="formPrev" type="button" hidden>← Atrás</button>
+        <button class="glass-button primary-button" id="formNext" type="button">Siguiente →</button>
+        <button class="glass-button primary-button" id="formSubmit" type="submit" hidden>Enviar solicitud <span>↗</span></button>
+      </div>
+      <div class="form-success" id="formSuccess" role="status" hidden>Abriendo Gmail con la solicitud preparada. Pulsa Enviar en Gmail para entregarla.</div>
+    </form>
+  </dialog>
+  <div class="request-toast" id="requestToast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon">✓</span><div><b>Solicitud pendiente de revisión</b><small>Tu información está preparada para enviarse.</small></div>
+  </div>
+  <button class="sound-toggle glass-button" id="soundToggle" type="button" aria-pressed="false" title="Activar o desactivar sonidos de interfaz">♫ <span>Sonidos: apagados</span></button>
+</body>
+</html>
