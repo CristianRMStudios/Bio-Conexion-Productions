@@ -375,11 +375,6 @@
      {title:'Las Aventuras De Barnaby', artist:'Conexión Productions', duration:'39:14', src:'assets/Music/Album/Las Aventuras de Barnaby (Tema principal)/Conexión Produccions - Las Aventuras De Barnaby.mp3', cover:'', coverUrl:'assets/Covers/CoverSound.png'},
     ],
     single: [
-     {title:'Contra Todo (Acoustic)', artist:'Revision de Artista · Demo', duration:'No Definido', src:'assets/Music/Single/CT/ContraTodo(Acoustic).mp3', cover:'D', coverUrl:'https://img.magnific.com/vector-gratis/proximamente-fondo-diseno-efecto-luz-enfoque_1017-27277.jpg?semt=ais_hybrid&w=740&q=80'},
-     {title:'No Me Van a Apagar', artist:'Revision de Artista · Demo', duration:'No Definido', src:'assets/Music/Single/NMVA/NoMeVanAPagar.mp3', cover:'D', coverUrl:'https://img.magnific.com/vector-gratis/proximamente-fondo-diseno-efecto-luz-enfoque_1017-27277.jpg?semt=ais_hybrid&w=740&q=80'},
-     {title:'Sin Pensarlo (Versión Banda)', artist:'Revision de Artista · Demo', duration:'No Definido', src:'assets/Music/Single/SP/SinPensarlo(VersiónBanda).mp3', cover:'D', coverUrl:'https://img.magnific.com/vector-gratis/proximamente-fondo-diseno-efecto-luz-enfoque_1017-27277.jpg?semt=ais_hybrid&w=740&q=80'},
-     {title:'Tus Ojos Alas 3 AM', artist:'Revision de Artista · Demo', duration:'No Definido', src:'assets/Music/Single/TOA3/TusOjosAlas3AM.mp3', cover:'D', coverUrl:'https://img.magnific.com/vector-gratis/proximamente-fondo-diseno-efecto-luz-enfoque_1017-27277.jpg?semt=ais_hybrid&w=740&q=80'},
-     {title:'Qué Vas a Hacer (Versión Banda)', artist:'Revision de Artista · Demo', duration:'No Definido', src:'assets/Music/Single/QVAH/QuéVasaHacer(VersiónBandaInstrumental).mp3', cover:'+', coverUrl:'https://img.magnific.com/vector-gratis/proximamente-fondo-diseno-efecto-luz-enfoque_1017-27277.jpg?semt=ais_hybrid&w=740&q=80'}
     ]
   };
   let currentRelease='ep', currentIndex=0;
